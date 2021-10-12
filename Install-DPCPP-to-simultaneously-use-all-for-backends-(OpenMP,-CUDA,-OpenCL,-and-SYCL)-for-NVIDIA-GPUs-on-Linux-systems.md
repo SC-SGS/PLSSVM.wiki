@@ -1,6 +1,4 @@
-## How to install DPC++ to simultaneously use all for backends (OpenMP, CUDA, OpenCL, and SYCL) for NVIDIA GPUs on Linux systems
-
-See also: https://intel.github.io/llvm-docs/GetStartedGuide.html#build-dpc-toolchain-with-support-for-nvidia-cuda
+(See also: https://intel.github.io/llvm-docs/GetStartedGuide.html#build-dpc-toolchain-with-support-for-nvidia-cuda)
 
 ### Specify and create DPC++ install directory
 ```bash
