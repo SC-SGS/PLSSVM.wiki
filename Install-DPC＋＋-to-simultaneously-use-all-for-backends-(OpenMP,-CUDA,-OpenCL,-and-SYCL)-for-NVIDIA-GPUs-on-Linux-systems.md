@@ -85,4 +85,4 @@ on the PLSSVM library should result in a message like (at the end of the CMake o
 ```
 
 ***
-last tested on 2021-10-12 with `clang version 14.0.0 (git@github.com:intel/llvm.git 1a08b7e2486416e2b87b06c95076dd36f85302da)`
+last tested on 2022-01-19 with `clang version 14.0.0 (https://github.com/intel/llvm fd355c7555ae4ec8995f3da8e0d90cff190ea6ea)`
