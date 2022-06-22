@@ -1,7 +1,7 @@
 Welcome to the PLSSVM wiki!
 
 For a list of current publications involving PLSSVM see: <br>
-[List of Publications]()
+[List of Publications](https://github.com/SC-SGS/PLSSVM/wiki/List-of-Publications-involving-PLSSVM)
 
 
 For a guide on HOWTO install DPC++ for our library see: <br>
