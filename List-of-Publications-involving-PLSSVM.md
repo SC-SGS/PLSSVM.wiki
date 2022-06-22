@@ -1,4 +1,4 @@
-- 23rd IEEE International Workshop on Parallel and Distributed Scientific and Engineering Computing (PDSEC 2022):
+## 23rd IEEE International Workshop on Parallel and Distributed Scientific and Engineering Computing (PDSEC 2022):
   ```text
   @inproceedings{10.1145/3529538.3529980,
     author = {Van Craen, Alexander and Breyer, Marcel and Pfl\"{u}ger, Dirk},
@@ -17,7 +17,7 @@
   ```
   The corresponding presentation can be found on [YouTube](https://youtu.be/LOKo59fem2Y).  
 
-- 10th International Workshop on OpenCL and SYCL 2022 (IWOCL & SYCLcon):
+## 10th International Workshop on OpenCL and SYCL 2022 (IWOCL & SYCLcon):
   ```text
   @inproceedings{10.1145/3529538.3529980,
     author = {Breyer, Marcel and Van Craen, Alexander and Pfl\"{u}ger, Dirk},
@@ -38,6 +38,6 @@
   ``` 
   The corresponding presentation can be found on [YouTube](https://youtu.be/-yphY7Rtltc).
 
-- Software Impacts:
+## Software Impacts:
 
   For supplementary material see: ()[]
