@@ -40,4 +40,4 @@
 
 ## Software Impacts
 
-  For supplementary material see: ()[]
+  [supplementary material](https://github.com/SC-SGS/PLSSVM/wiki/Software-Impacts-Supplementary-Material)
