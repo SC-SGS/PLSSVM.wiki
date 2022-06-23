@@ -35,7 +35,7 @@ cmake --build build -- install
 export PATH=$DPCPP_HOME/llvm/build/bin:$PATH
 export LIBRARY_PATH=$DPCPP_HOME/llvm/build/lib:$LIBRARY_PATH
 export LD_LIBRARY_PATH=$DPCPP_HOME/llvm/build/install/lib:$DPCPP_HOME/llvm/build/lib:$LD_LIBRARY_PATH
-export CPLUS_INCLUDE_PATH=$DPCPP_HOME/llvm/build/projects/openmp/runtime/src:$DPCPP_HOME/llvm/build/install/include/sycl:$CPLUS_INCLUDE_PATH
+export CPLUS_INCLUDE_PATH=$DPCPP_HOME/llvm/build/projects/openmp/runtime/src:$DPCPP_HOME/llvm/build/install/include:$CPLUS_INCLUDE_PATH
 ```
 
 ***
