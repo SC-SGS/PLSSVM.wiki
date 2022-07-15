@@ -39,5 +39,19 @@
   The corresponding presentation can be found on [YouTube](https://youtu.be/-yphY7Rtltc).
 
 ## Software Impacts
+  ```text
+  @article{VANCRAEN2022100343,
+    title = {PLSSVM—Parallel Least Squares Support Vector Machine},
+    journal = {Software Impacts},
+    volume = {14},
+    pages = {100343},
+    year = {2022},
+    issn = {2665-9638},
+    doi = {https://doi.org/10.1016/j.simpa.2022.100343},
+    url = {https://www.sciencedirect.com/science/article/pii/S2665963822000641},
+    author = {Alexander {Van Craen} and Marcel Breyer and Dirk Pflüger},
+    keywords = {Machine learning, SVM, Performance portability, GPU, CPU}
+  }
+  ``` 
 
   [supplementary material](https://github.com/SC-SGS/PLSSVM/wiki/Software-Impacts-Supplementary-Material)
