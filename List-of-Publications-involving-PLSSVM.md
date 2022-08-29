@@ -1,18 +1,14 @@
 ## 23rd IEEE International Workshop on Parallel and Distributed Scientific and Engineering Computing (PDSEC 2022)
   ```text
-  @inproceedings{10.1145/3529538.3529980,
-    author = {Van Craen, Alexander and Breyer, Marcel and Pfl\"{u}ger, Dirk},
-    title = {PLSSVM: A (multi-)GPGPU-accelerated Least Squares Support Vector Machine},
-    year = {2022},
-    isbn = {978-1-6654-9747-3},
-    publisher = {IEEE},
-    url = {https://doi.org/10.1109/IPDPSW55747.2022.00138},
-    doi = {10.1109/IPDPSW55747.2022.00138},
-    booktitle = {International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},
-    keywords = {Machine Learning, SVM, Optimization, Performance Evaluation, Graphics Processors, OpenMP, CUDA, OpenCL, SYCL},
-    location = {Lyon, France},
-    series = {IPDPSW'22},
-    note = {to be published}
+  @inproceedings{9835379,
+    author={Van Craen, Alexander and Breyer, Marcel and Pfl\"{u}ger, Dirk},
+    booktitle={2022 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)}, 
+    title={PLSSVM: A (multi-)GPGPU-accelerated Least Squares Support Vector Machine}, 
+    year={2022},
+    volume={},
+    number={},
+    pages={818-827},
+    doi={10.1109/IPDPSW55747.2022.00138}
   }
   ```
   The corresponding presentation can be found on [YouTube](https://youtu.be/LOKo59fem2Y).  
