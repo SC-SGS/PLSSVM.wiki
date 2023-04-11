@@ -51,3 +51,23 @@
   ``` 
 
   [supplementary material](https://github.com/SC-SGS/PLSSVM/wiki/Software-Impacts-Supplementary-Material)
+
+## 11th International Workshop on OpenCL and SYCL 2023 (IWOCL & SYCLcon)
+```text
+  @inproceedings{10.1145/3585341.3585369,
+    author = {Breyer, Marcel and Van Craen, Alexander and Pfl\"{u}ger, Dirk},
+    title = {Performance Evolution of Different SYCL Implementations Based on the Parallel Least Squares Support Vector Machine Library},
+    year = {2023},
+    isbn = {9798400707452},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3585341.3585369},
+    doi = {10.1145/3585341.3585369},
+    booktitle = {Proceedings of the 2023 International Workshop on OpenCL},
+    articleno = {24},
+    numpages = {12},
+    keywords = {Machine Learning, HIP, Performance Evaluation, CUDA, GPU, OpenMP, CPU, SVM, SYCL, Performance Portability, OpenCL},
+    location = {Cambridge, United Kingdom},
+    series = {IWOCL '23}
+  }
+```
