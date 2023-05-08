@@ -32,7 +32,7 @@
     series = {IWOCL'22}
   }
   ``` 
-  The corresponding presentation can be found on [YouTube](https://youtu.be/-yphY7Rtltc).
+  The corresponding presentation can be found on [YouTube](https://youtu.be/-yphY7Rtltc) with these [Slides](https://www.iwocl.org/wp-content/uploads/05-presentation-iwocl-syclcon-2022-breyer.pdf).
 
 ## Software Impacts
   ```text
@@ -71,3 +71,4 @@
     series = {IWOCL '23}
   }
 ```
+  The corresponding presentation can be found on [YouTube](https://youtu.be/aXkteBLiwfU) with these [Slides](https://www.iwocl.org/wp-content/uploads/iwocl-2023-Marcel-Breyer-1602.pdf).
