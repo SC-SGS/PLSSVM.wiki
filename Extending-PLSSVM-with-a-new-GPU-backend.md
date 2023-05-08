@@ -1,3 +1,5 @@
+# **Warning, this is deprecated! We will update this page soon.**
+
 This page should be a small guide on HOWTO add a new GPU backend to our PLSSVM library.
 It may miss some things that must be changed for a new GPU backend.
 
