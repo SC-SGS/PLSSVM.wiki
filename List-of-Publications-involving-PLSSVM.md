@@ -72,3 +72,23 @@
   }
 ```
   The corresponding presentation can be found on [YouTube](https://youtu.be/aXkteBLiwfU) with these [Slides](https://www.iwocl.org/wp-content/uploads/iwocl-2023-Marcel-Breyer-1602.pdf).
+
+## 12th International Workshop on OpenCL and SYCL 2024 (IWOCL & SYCLcon)
+```text
+  @inproceedings{10.1145/3648115.3648130,
+    author = {Breyer, Marcel and Van Craen, Alexander and Pfl\"{u}ger, Dirk},
+    title = {Evaluation of SYCL’s Different Data Parallel Kernels},
+    year = {2024},
+    isbn = {9798400717901},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3648115.3648130},
+    doi = {10.1145/3648115.3648130},
+    booktitle = {Proceedings of the 12th International Workshop on OpenCL and SYCL},
+    articleno = {10},
+    numpages = {4},
+    keywords = {CPU, GPU, Performance Evaluation, SVM, SYCL},
+    location = {<conf-loc>, <city>Chicago</city>, <state>IL</state>, <country>USA</country>, </conf-loc>},
+    series = {IWOCL '24}
+  }
+```
