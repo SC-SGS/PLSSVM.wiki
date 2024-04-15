@@ -12,3 +12,4 @@
 ## Other Projects
 - Bachelor Forschungsprojekt: _Sparse Datastructures for the „Parallel Least Squares Support Vector Machine“ (PLSSVM)_ by 	
 Arlt, Boschmann, Duttle, Miliczek, Schmidt.
+- Bachelor Forschungsprojekt: _A Comparison of Neural Networks and a Parallel Least Squares Support Vector Machine Based on Complexity and Energy Consumption_ by Baratto, Möllmann, Onyems, Schulte, Bloch.
