@@ -13,12 +13,12 @@ Runtime comparison with other SVM implementations using three different dense da
 Other SVM implementations we were not able to use in our comparison due
 to compile or runtime errors on our Linux machine:
 
--  `DPSVM @ commit 771221f <https://github.com/thesiddharth/dpsvm/tree/771221f>`__: deadlock during execution
--  `mutisvm <https://code.google.com/archive/p/multisvm/>`__: Visual Studio build files only
--  `cuSVM <http://patternsonascreen.net/cusvm.html>`__: Windows 32bit only
--  `svm-gpu @ commit b2d1c0c <https://github.com/murtazajafferji/svm-gpu/tree/b2d1c0c>`__: internal Python error
--  `wuSVM @ commit 43be1b7 <https://github.com/aliciasun/wusvm/tree/43be1b7>`__: throws an exception
--  `SYCL-ML @ commit 7a5d5ba <https://github.com/codeplaysoftware/SYCL-ML/tree/7a5d5ba>`__: invalid pointer in example application
--  `SVMBenchmark @ commit c55d578 <https://github.com/OrcusCZ/SVMbenchmark>`__: different SVMs, however, in our tests none of these were able to achieve reasonable accuracy or did not execute at all
+-  `DPSVM @ commit 771221f <https://github.com/thesiddharth/dpsvm/tree/771221f>`: deadlock during execution
+-  `mutisvm <https://code.google.com/archive/p/multisvm/>`: Visual Studio build files only
+-  `cuSVM <http://patternsonascreen.net/cusvm.html>`: Windows 32bit only
+-  `svm-gpu @ commit b2d1c0c <https://github.com/murtazajafferji/svm-gpu/tree/b2d1c0c>`: internal Python error
+-  `wuSVM @ commit 43be1b7 <https://github.com/aliciasun/wusvm/tree/43be1b7>`: throws an exception
+-  `SYCL-ML @ commit 7a5d5ba <https://github.com/codeplaysoftware/SYCL-ML/tree/7a5d5ba>`: invalid pointer in example application
+-  `SVMBenchmark @ commit c55d578 <https://github.com/OrcusCZ/SVMbenchmark>`: different SVMs, however, in our tests none of these were able to achieve reasonable accuracy or did not execute at all
 
 If you know fixes for one of the above SVMs or implemented a new SVM library, we would be happy to hear from you and update our table accordingly.
