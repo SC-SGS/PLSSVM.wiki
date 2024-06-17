@@ -92,4 +92,4 @@
     series = {IWOCL '24}
   }
 ```
-  The corresponding presentation can be found on TODO with these [Slides](https://www.iwocl.org/wp-content/uploads/7601_Marcel-Breyer-University_of_Stuttgart.pdf). Our paper also won the award for the best [**Outstanding Short Paper or Technical Talk**](https://www.iwocl.org/iwocl-2024/program/).
+  The corresponding presentation can be found on [YouTube](https://youtu.be/Khe0Y_h1kN4) with these [Slides](https://www.iwocl.org/wp-content/uploads/7601_Marcel-Breyer-University_of_Stuttgart.pdf). Our paper also won the award for the best [**Outstanding Short Paper or Technical Talk**](https://www.iwocl.org/iwocl-2024/program/).
