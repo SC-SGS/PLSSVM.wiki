@@ -93,3 +93,12 @@
   }
 ```
   The corresponding presentation can be found on [YouTube](https://youtu.be/Khe0Y_h1kN4) with these [Slides](https://www.iwocl.org/wp-content/uploads/7601_Marcel-Breyer-University_of_Stuttgart.pdf). Our paper also won the award for the best [**Outstanding Short Paper or Technical Talk**](https://www.iwocl.org/iwocl-2024/program/).
+
+## 23rd IEEE International Symposium on Parallel and Distributed Computing (ISPDC 2024)
+```text
+  @inproceedings{plssvm_ispdc,
+    author = {Breyer, Marcel and Van Craen, Alexander and Pfl\"{u}ger, Dirk},
+    title = {Short Paper: Evaluation of stdpar Compilers on a Kernel Matrix Assembly and a BLAS Level 3 SYMM Kernel},
+    year = {2024}
+  }
+```
