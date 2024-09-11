@@ -9,6 +9,8 @@
   doi={http://dx.doi.org/10.18419/opus-12767}
 }
 ```
+- Master Thesis: _Analysis of different preconditioners for kernel matrices based on the PLSSVM library using SYCL_ by Jonas Horstmann.
+
 ## Other Projects
 - Bachelor Forschungsprojekt: _Sparse Datastructures for the „Parallel Least Squares Support Vector Machine“ (PLSSVM)_ by 	
 Arlt, Boschmann, Duttle, Miliczek, Schmidt.
