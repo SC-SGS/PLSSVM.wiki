@@ -3,6 +3,7 @@ Runtime comparison with other SVM implementations using three different dense da
 | library                                                                                  | precision | small | small | medium | medium | large     | large |
 |------------------------------------------------------------------------------------------|-----------|-------|--------|--------|--------|-----------|--------|
 | PLSSVM | double    | 0.65s | 100%   | 3.80s  | 98.92% | 3min 44s  | 95.64% |
+| [PLSSVM @ commit d7e6564](https://github.com/SC-SGS/PLSSVM/commit/d7e6564) | double | 0.44s | 100%   | 1.34s  | 100% | 46.5s  | 100% |
 | [ThunderSVM @ commit 802e6ed](https://github.com/Xtra-Computing/thundersvm/tree/802e6ed) | double    | 1.16s | 100%   | 13.51s | 99.99% | 7min 57s  | 99.99% |
 | [gpusvm @ commit 342e946](https://github.com/niitsuma/gpusvm/tree/342e946)               | float     | 1.42s | 92.48% | 30.33s | 90.78% | 4min 57s  | 82.73% |
 | [GPUMLiB @ commit 94f8aab](https://github.com/caweinshenker/GPUMLiB/tree/94f8aab)        | float     | 1.94s | 100%   | 22.93s | 73.66% | 15min 41s | 73.26% |
