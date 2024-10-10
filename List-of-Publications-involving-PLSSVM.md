@@ -96,9 +96,15 @@
 
 ## 23rd IEEE International Symposium on Parallel and Distributed Computing (ISPDC 2024)
 ```text
-  @inproceedings{plssvm_ispdc,
-    author = {Breyer, Marcel and Van Craen, Alexander and Pfl\"{u}ger, Dirk},
-    title = {Short Paper: Evaluation of stdpar Compilers on a Kernel Matrix Assembly and a BLAS Level 3 SYMM Kernel},
-    year = {2024}
+  @inproceedings{10705404,
+    author={Breyer, Marcel and Craen, Alexander Van and Pflüger, Dirk},
+    booktitle={2024 23rd International Symposium on Parallel and Distributed Computing (ISPDC)}, 
+    title={Short Paper: Evaluation of stdpar Compilers on a Kernel Matrix Assembly and a BLAS Level 3 SYMM Kernel}, 
+    year={2024},
+    volume={},
+    number={},
+    pages={1-5},
+    keywords={Codes;Runtime;Graphics processing units;C++ languages;Hardware;Libraries;Kernel;Usability;Standards;Assembly;Index Terms-stdpar;PLSSVM;Kernel Matrix Assembly;Performance;Benchmarking},
+    doi={10.1109/ISPDC62236.2024.10705404}
   }
 ```
